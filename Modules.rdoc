@@ -14,6 +14,8 @@ Make sure that you're not already calling rescue_from Exception after the includ
 
 Consider those sporadic Ruby segmentation faults mentioned above when you include this line ;-)
 
+http://img228.imageshack.us/img228/8154/documentalistexceptions.jpg
+
 == 3) RSpec Log
 
 Write the result of an rspec command to log/rspec.log

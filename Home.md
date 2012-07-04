@@ -1,1 +1,4 @@
-Welcome to the rails_info wiki!
+### Getting Started
+
+* [[Installation]]
+* [[Modules]]

@@ -16,7 +16,13 @@ Consider those sporadic Ruby segmentation faults mentioned above when you includ
 
 http://img228.imageshack.us/img228/8154/documentalistexceptions.jpg
 
-== 3) RSpec Log
+== 3) Routes
+
+http://localhost:3000/rails/info/routes
+
+http://img225.imageshack.us/img225/3684/railsinforoutes.png
+
+== 4) RSpec Log
 
 Write the result of an rspec command to log/rspec.log
 
@@ -25,3 +31,6 @@ Write the result of an rspec command to log/rspec.log
 Run your rails development server if not already started and request the following page:
 
   http://localhost:3000/rails/info/logs/test/rspec
+
+http://img406.imageshack.us/img406/8178/railsinforspeclog.png
+

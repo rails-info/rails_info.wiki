@@ -1,3 +1,5 @@
+See [[Module Wish List]], too.
+
 == 1) Request the Web interface
 
 Just start your Rails 3 application server and request the following page in your browser.

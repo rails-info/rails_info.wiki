@@ -22,7 +22,13 @@ http://localhost:3000/rails/info/routes
 
 http://img225.imageshack.us/img225/3684/railsinforoutes.png
 
-== 4) RSpec Log
+== 4) Server Log
+
+Presents your rails server log files in /log for the given Rails root ordered by newest request descending.
+
+Hides asset and rails/info requests.
+
+== 5) RSpec Log
 
 Write the result of an rspec command to log/rspec.log
 

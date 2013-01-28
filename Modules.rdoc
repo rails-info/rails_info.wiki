@@ -8,7 +8,7 @@ Just start your Rails 3 application server and request the following page in you
 
 == 2) Custom Exception Stack Trace View
 
-((*NOTICE:*)) This feature will be no longer supported. Look for this gem for a more advanced variant: https://github.com/charliesome/better_errors
+*NOTICE:* This feature will be no longer supported. Look for this gem for a more advanced variant: https://github.com/charliesome/better_errors
 
 Add the following line at the top of your ApplicationController to replace the standard stack trace view by a customized version which displays the code snippet for each file of the stack trace inline:
 

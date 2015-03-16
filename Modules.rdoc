@@ -4,7 +4,7 @@ See [[Module Wish List]], too.
 
 Just start your Rails 3 application server and request the following page in your browser.
 
-  http://localhost:3001/rails/info
+  http://localhost:3000/rails/info
 
 == 2) Custom Exception Stack Trace View
 
@@ -46,7 +46,7 @@ http://img406.imageshack.us/img406/8178/railsinforspeclog.png
 
 == 5) Git Commit Filter
 
-Available under the menu item Version Control > Filter or /rails/info/version_control/filters.
+Available under the menu item Version Control > Filter or http://localhost:3000/rails/info/version_control/filters.
 
 It shows you commit by given criteria like path, author, time span or message (you can use hashtags here to e.g. filter by issue ID).
 

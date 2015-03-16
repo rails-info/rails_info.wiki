@@ -44,3 +44,14 @@ Run your rails development server if not already started and request the followi
 
 http://img406.imageshack.us/img406/8178/railsinforspeclog.png
 
+== 5) Git Commit Filter
+
+Available under the menu item Version Control > Filter or /rails/info/version_control/filters.
+
+It shows you commit by given criteria like path, author, time span or message (you can use hashtags here to e.g. filter by issue ID).
+
+The example shows a query for all commits with [#56](https://github.com/home-page/home_page/issues/56) in the message.
+The commits are grouped by category (library, model, controller, javascript, view, configuration and misc) and file name.
+Under each file tab you'll find all commits for the file with the given criteria.
+
+http://imageshack.com/a/img673/9880/35a4Lj.png
